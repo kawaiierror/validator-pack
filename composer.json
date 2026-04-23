@@ -1,0 +1,8 @@
+{
+  "name": "kawaiierror/validator-pack",
+  "autoload": {
+    "psr-4": {
+      "MyValidator\\": "src/"
+    }
+  }
+}
