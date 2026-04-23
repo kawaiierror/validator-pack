@@ -1,8 +1,15 @@
 {
   "name": "kawaiierror/validator-pack",
+  "description": "My first php validator pack",
+  "license": "MIT",
   "autoload": {
     "psr-4": {
       "MyValidator\\": "src/"
     }
-  }
+  },
+  "authors": [
+    {
+      "name": "kawaiierror"
+    }
+    ]
 }
